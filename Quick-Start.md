@@ -9,6 +9,10 @@ and a couple of additional Python packages: pydot and lxml. These are best insta
 * pip install -U lxml
 * pip install -U pydot
 
+Finally Graphviz is required to plot the tree:
+
+* http://www.graphviz.org/Download_windows.php
+
 # Running FamilyTree
 
 Simply execute file: RunFamilyTreeGUI.py
