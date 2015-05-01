@@ -11,7 +11,7 @@ and a couple of additional Python packages: pydot and lxml. These are best insta
 
 Finally Graphviz is required to plot the tree:
 
-* http://www.graphviz.org/Download_windows.php
+* http://www.graphviz.org
 
 # Running FamilyTree
 
